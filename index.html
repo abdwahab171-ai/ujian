@@ -30,7 +30,7 @@ dialog{border:0;border-radius:8px;width:340px}dialog label{display:block}dialog 
 <div id="print"></div><div id="load">Memproses…</div><dialog id="dlg"></dialog>
 <script>
 // GANTI dengan URL Web app Apps Script (berakhiran /exec)
-const API=https:"https://script.google.com/a/macros/guru.smk.belajar.id/s/AKfycbz7JjmfOVHeM7fxJGCfoxjPnFGYSRksyf8PxQOmLgmfX9JA57F0J_Qa-8x8t1GDENlU/exec'
+const API=https:'https://script.google.com/a/macros/guru.smk.belajar.id/s/AKfycbz7JjmfOVHeM7fxJGCfoxjPnFGYSRksyf8PxQOmLgmfX9JA57F0J_Qa-8x8t1GDENlU/exec'
 let T,D,page='Dashboard',draf=null,pilih=null,cari='',urut='nama';
 const $=i=>document.getElementById(i), esc=v=>String(v??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const acakArr=a=>{for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
